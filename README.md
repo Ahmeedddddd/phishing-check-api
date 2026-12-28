@@ -17,7 +17,7 @@ What makes it more than a prompt around an AI model:
 
 > The free server sleeps when nobody uses it. The first call can take about one minute.
 
-![The web page with a suspicious SMS and the emergency steps](docs/web-page.png)
+![Live result: a fake bpost SMS gets 85/100](docs/live-result.jpg)
 
 ## The problem
 
@@ -214,6 +214,10 @@ The [`examples`](examples) folder has four invented messages: three phishing mes
 ![The interactive documentation](docs/swagger-overview.png)
 
 There are also 63 automatic tests. They use a fake AI, so they need no key and no internet.
+
+The fixed emergency steps work without AI:
+
+![The web page with the emergency steps](docs/web-page.png)
 
 ## Run it yourself
 
