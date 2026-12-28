@@ -11,9 +11,9 @@ What makes it more than a prompt around an AI model:
 - **It helps when it is already too late.** Fixed emergency steps for "I clicked" or "I gave my bank details".
 - **It is measured.** 30 test messages show how often it is right, with and without AI.
 
-- **Web page:** https://phishing-check-api.onrender.com
-- **Interactive documentation (Swagger):** https://phishing-check-api.onrender.com/docs
-- **OpenAPI specification:** https://phishing-check-api.onrender.com/openapi.json
+- **Web page:** https://phishing-check-api-4r26.onrender.com
+- **Interactive documentation (Swagger):** https://phishing-check-api-4r26.onrender.com/docs
+- **OpenAPI specification:** https://phishing-check-api-4r26.onrender.com/openapi.json
 
 > The free server sleeps when nobody uses it. The first call can take about one minute.
 
@@ -97,14 +97,14 @@ project. Real messages will give a lower score.
 ## Quick test
 
 ```bash
-curl -X POST https://phishing-check-api.onrender.com/check \
+curl -X POST https://phishing-check-api-4r26.onrender.com/check \
   -H "Content-Type: application/json" -d @examples/1-pakje-sms.json
 ```
 
 A screenshot:
 
 ```bash
-curl -F "file=@screenshot.png" -F "language=nl" https://phishing-check-api.onrender.com/check/image
+curl -F "file=@screenshot.png" -F "language=nl" https://phishing-check-api-4r26.onrender.com/check/image
 ```
 
 Example of the structure (the words and the score come from the AI and differ per call):
